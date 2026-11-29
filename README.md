@@ -114,6 +114,24 @@ Add the same block to `.cursor/mcp.json` in your project, or to `mcp.json` in yo
 }
 ```
 
+### VS Code (GitHub Copilot)
+
+Create `.vscode/mcp.json` in your workspace (VS Code uses the key `servers`):
+
+```json
+{
+  "servers": {
+    "richbinder": {
+      "type": "stdio",
+      "command": "rbctl.exe",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+Open the file, click **Start** above `richbinder`, then use Copilot Chat in Agent mode. Approve the connection in RichBinder when it asks.
+
 ### Gemini CLI
 
 Add the same block to `settings.json` in your user `.gemini` folder:
