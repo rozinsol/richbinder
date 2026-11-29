@@ -1,5 +1,7 @@
 # RichBinder MCP — connect your documents to AI agents
 
+**[Get RichBinder from the Microsoft Store](https://apps.microsoft.com/detail/9ndj4bjf44wg?cid=rb-en-github-readme)** (Windows 10 / 11)
+
 Website: [richbinder.com](https://richbinder.com/en/) · [Features](https://richbinder.com/en/features/)
 
 RichBinder is a document binder app for Windows. Its built-in MCP server lets an AI agent search the documents you keep in RichBinder, read the matching passages and quote them. You decide in the app which binders an agent may read, and whether it may change anything at all.
