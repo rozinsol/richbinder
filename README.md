@@ -175,6 +175,12 @@ Data handling follows the RichBinder privacy policy: https://richbinder.com/en/l
 
 The account steps (sign-in, trial, license) are handled by the RozinSol account service, which has its own privacy policy: https://rozinsol.com/en/legal/privacy/
 
+## Partnerships
+
+We may offer creators and media we decide to work with a 2-month (60-day) evaluation license for RichBinder AI Edition. After you create a RozinSol account and verify your email, you can use it on one PC. We don't collect payment information, and it ends without automatic billing when the period is over. You are under no obligation to feature it, but if you publish a video or post using the license, you must disclose that you received it for free.
+
+Partnership inquiries: partnerships@rozinsol.com — please read how we handle your information first: [Partnerships](https://richbinder.com/en/#partners)
+
 ## Support
 
 Contact: support@rozinsol.com
