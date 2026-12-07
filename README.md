@@ -4,7 +4,7 @@
 
 Website: [richbinder.com](https://richbinder.com/en/) · [Features](https://richbinder.com/en/features/)
 
-RichBinder is a document binder app for Windows. Its built-in MCP server lets an AI agent search the documents you keep in RichBinder, read the matching passages and quote them. You decide in the app which binders an agent may read, and whether it may change anything at all.
+RichBinder is a document management, knowledge management and intelligent unified search solution that runs on your PC (Windows 10 / 11). Its built-in MCP server lets an AI agent search the documents you keep in RichBinder, read the matching passages and quote them. You decide in the app which binders an agent may read, and whether it may change anything at all.
 
 This repository is the setup guide. It contains configuration examples and documentation only — no executable code.
 
@@ -179,7 +179,7 @@ The account steps (sign-in, trial, license) are handled by the RozinSol account 
 
 We may offer creators and media we decide to work with a 2-month (60-day) evaluation license for RichBinder AI Edition. After you create a RozinSol account and verify your email, you can use it on one PC. We don't collect payment information, and it ends without automatic billing when the period is over. You are under no obligation to feature it, but if you publish a video or post using the license, you must disclose that you received it for free.
 
-Partnership inquiries: partnerships@rozinsol.com — please read how we handle your information first: [Partnerships](https://richbinder.com/en/#partners)
+Partnership inquiries: partnerships@rozinsol.com — please read how we handle your information first: [Partnerships](https://richbinder.com/en/partners/)
 
 ## Support
 
