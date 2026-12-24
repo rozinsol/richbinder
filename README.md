@@ -25,6 +25,8 @@ The first time an AI agent connects, the connection waits for you. Approve it in
 
 ## What the agent can do
 
+`viewer_state`, `viewer_goto`, `viewer_find`, `note_write` and `note_delete` need RichBinder 1.1.8 or later, and the tools marked 1.3.0 need RichBinder 1.3.0 or later. If you do not see them, update RichBinder from the Microsoft Store. `fields_get` and the organizing tools (`organize_*`) use Professional edition features, which the AI edition and the trial include.
+
 ### Read (always read-only)
 
 | Tool | What it does |
@@ -35,12 +37,23 @@ The first time an AI agent connects, the connection waits for you. Approve it in
 | `fetch` | Reads a passage of a matched document so the agent can quote it. |
 | `check_decision` | Looks up records in your documents that relate to a decision text and returns them with citations. It does not judge; the agent reads the records and decides. |
 | `needs_list`, `needs_get`, `continue` | Read open-question records and the notes left for continuing earlier work. |
+| `viewer_state` | Tells whether a document is open in the RichBinder viewer, which page is showing, and the document's id. It returns no file name, path or text. |
+| `saved_search` (1.3.0) | Lists your saved searches or runs one. |
+| `tables_get` (1.3.0) | Reads the tables of one Excel (.xlsx), Word (.docx), Hangul (.hwpx) or Markdown document. |
+| `fields_get` (1.3.0) | Reads the fields RichBinder extracted from one document, and whether a person confirmed each value. |
+| `compare` (1.3.0) | Compares the text of two documents. Text that was read from a scan (OCR), edited by a person, of unknown origin or not read yet is not compared. |
+| `duplicates_list` (1.3.0) | Lists duplicate candidates from the last duplicate scan made in the app. It deletes nothing. |
+| `pii_find` (1.3.0) | Finds personal-information candidates in one document. Values are returned masked. It may miss some or include others by mistake. |
+| `files_name_suggest` (1.3.0) | Suggests file names from the naming rule. It renames nothing. |
+| `organize_results`, `organize_review`, `organize_moves` (1.3.0) | Read the results, the review list and the move history of automatic organizing. They work only on a connection where you allowed managing organizing rules. |
 
 ### Show on screen
 
 | Tool | What it does |
 |---|---|
 | `open` | Opens one search hit on your screen in the RichBinder app. It changes nothing and returns no document text. |
+| `viewer_goto` | Moves the document open in the RichBinder viewer to a page. It changes only what is shown on screen. |
+| `viewer_find` | Marks a word in the document open in the RichBinder viewer and returns the pages where it appears. It changes only what is shown on screen. |
 
 ### Change (off unless you turn it on)
 
@@ -50,6 +63,12 @@ These tools work only on a connection where you turned the matching permission o
 |---|---|
 | `needs_create`, `evidence_link`, `handoff_write`, `needs_close_request` | Add an open-question record, propose evidence for it, write a handoff note, or ask you to close it. A close is only a request; you confirm it in the app. |
 | `files_create` | Creates one new text document in a binder. It never overwrites an existing file. You may be asked in the app first. |
+| `note_write` | Keeps a summary or key values for a document the agent has read, so the next question can reuse them. Writing again replaces the earlier note. The document file itself is not changed. |
+| `note_delete` | Deletes the notes kept for one document, including notes another AI agent wrote for it. |
+| `files_move`, `files_rename` (1.3.0) | Move one document to another folder in the same binder, or rename it. You are asked in the app every time, and you can undo it in the app. They never overwrite an existing file. |
+| `files_import` (1.3.0) | Copies one file from this PC into a binder. The original stays as it is. You are asked in the app every time. |
+| `pdf_export` (1.3.0) | Combines up to 20 image documents into one new PDF in a binder. You are asked in the app every time. |
+| `organize_retry`, `organize_undo` (1.3.0) | Ask automatic organizing to try a blocked item again, or move a file it moved back. You are asked in the app every time. |
 | `files_edit` | Replaces the text of one existing text document. You are asked in the app (allow once, always for this connection, or deny). Nothing is written unless you allow it, and an unanswered request expires after two minutes. The app keeps the original before writing. |
 | `files_trash` | Moves documents to the Windows Recycle Bin. If a file cannot go to the Recycle Bin, you are always asked in the app first. |
 | `binders_add`, `binders_remove` | Add a folder as a binder, or remove a binder from the list. You are asked in the app every time. Removing a binder deletes no files. |
@@ -95,7 +114,7 @@ Add this to `claude_desktop_config.json` (Settings → Developer → Edit Config
 }
 ```
 
-Prefer not to edit the file? Install RichBinder as a Claude Desktop extension instead: download `richbinder-1.1.4.mcpb` from the [richbinder-plugin Releases](https://github.com/rozinsol/richbinder-plugin/releases) page, then open Claude Desktop, go to Settings > Extensions and drag the file onto that page. The extension is not signed, so Claude Desktop shows a warning that it is not verified by Anthropic. Install it only if you trust that repository. It needs the same things as above.
+Prefer not to edit the file? Install RichBinder as a Claude Desktop extension instead: download `richbinder-1.3.1.mcpb` from the [richbinder-plugin Releases](https://github.com/rozinsol/richbinder-plugin/releases) page, then open Claude Desktop, go to Settings > Extensions and drag the file onto that page. The extension is not signed, so Claude Desktop shows a warning that it is not verified by Anthropic. Install it only if you trust that repository. It needs the same things as above.
 
 For Claude Code there is also the [RichBinder plugin for Claude](https://github.com/rozinsol/richbinder-plugin).
 
@@ -188,3 +207,7 @@ Contact: support@rozinsol.com
 ## License
 
 The text and configuration examples in this repository are licensed under the MIT License (see [LICENSE](LICENSE)). The RichBinder app and `rbctl.exe` are not covered by this license; they are licensed under their own end-user license agreement.
+
+## Trademarks
+
+Claude is a trademark of Anthropic. Microsoft, Windows, Excel and Word are trademarks of the Microsoft group of companies. Hangul is a trademark of Hancom Inc. This guide is not affiliated with, endorsed by, or sponsored by any of these companies.
