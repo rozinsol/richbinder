@@ -6,7 +6,7 @@ Website: [richbinder.com](https://richbinder.com/en/) · [Features](https://rich
 
 RichBinder is a document management, knowledge management and intelligent unified search solution that runs on your PC (Windows 10 / 11). Its built-in MCP server lets an AI agent search the documents you keep in RichBinder, read the matching passages and quote them. You decide in the app which binders an agent may read, and whether it may change anything at all.
 
-This repository is the setup guide. It contains configuration examples and documentation only — no executable code.
+This repository is the setup guide. It contains configuration examples and documentation, and one maintenance workflow that lists our releases in the MCP Registry. It contains no program code.
 
 See it work: [RichBinder MCP demo on YouTube](https://youtu.be/Ymw58NCq_nE). The same demo in Japanese and Korean is in [this playlist](https://www.youtube.com/playlist?list=PLU77_AKSoUiY).
 
