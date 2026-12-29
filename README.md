@@ -8,7 +8,7 @@ RichBinder is a document management, knowledge management and intelligent unifie
 
 This repository is the setup guide. It contains configuration examples and documentation, and one maintenance workflow that lists our releases in the MCP Registry. It contains no program code.
 
-See it work: [RichBinder MCP demo on YouTube](https://youtu.be/Ymw58NCq_nE). The same demo in Japanese and Korean is in [this playlist](https://www.youtube.com/playlist?list=PLU77_AKSoUiY).
+Step-by-step guide: [Use RichBinder with an AI agent](https://richbinder.com/en/guides/ai-agent-scanned-documents/).
 
 ## Before you start
 
